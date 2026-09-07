@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /referral-link
+
+Sitemap: https://betclassit.com/sitemap.xml
